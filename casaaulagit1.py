@@ -1,10 +1,10 @@
-nome_motorista = (input("Qual seu nome? :"))
-1partida = (input("Qual ponto de partida? :"))
-2destino = (input("Qual o destino? :"))
-distancia = float(input("Qual a distância que será percorrida? (km):"))
-consumo_carro = float(imput("Qual o consumo médio do veiculo? (km/l):"))
-preco_litro = float(input("Qual o preço do litro do combustivel? (R$):"))
-Litros_necessario = distancia / consumo_carro
+nome_motorista = (input("Qual seu nome? "))
+partida = (input("Qual ponto de partida? "))
+destino = (input("Qual o destino? "))
+distancia = float(input("Qual a distância que será percorrida? KM "))
+consumo_carro = float(imput("Qual o consumo médio do veiculo? KM/L "))
+preco_litro = float(input("Qual o preço do litro do combustivel? R$ "))
+litros_necessario = distancia / consumo_carro
 custo_total = litros_necessario * preco_litro
 custo_km = distancia / custo_total
 
