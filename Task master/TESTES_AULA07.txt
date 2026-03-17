@@ -1,0 +1,29 @@
+=== TASK MANAGER v1.0 ===
+1 - Criar tarefa
+2 - Listar tarefas
+3 - Sair
+
+Escolha uma opção:1
+Nome da tarefa: Estudar Phyton
+✅ Tarefa 'Estudar Phyton' criada com sucesso!
+
+
+
+=== TASK MANAGER v1.0 ===
+1 - Criar tarefa
+2 - Listar tarefas
+3 - Sair
+
+Escolha uma opção:1
+Nome da tarefa: 
+❌ Nome da tarefa não pode ser vazio!
+
+
+
+=== TASK MANAGER v1.0 ===
+1 - Criar tarefa
+2 - Listar tarefas
+3 - Sair
+
+Escolha uma opção:9
+❌ Opção inválida! Digite 1, 2 ou 3
